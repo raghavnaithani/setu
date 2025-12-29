@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///media/sagesujal/DEV/bytes/SecureGIG/Entreprise%20Panel/src/app/employer/verify/page.tsx"],"sourcesContent":["import { redirect } from \"next/navigation\"\n\nexport default function EmployerVerifyRedirect() {\n  // Backwards compatibility: redirect /employer/verify to top-level /verify\n  redirect(\"/verify\")\n}\n"],"names":[],"mappings":";;;;AAAA;AAAA;;AAEe,SAAS;IACtB,0EAA0E;IAC1E,IAAA,iMAAQ,EAAC;AACX"}}]
+}

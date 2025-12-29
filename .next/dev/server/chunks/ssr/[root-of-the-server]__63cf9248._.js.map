@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///media/sagesujal/DEV/bytes/SecureGIG/Entreprise%20Panel/src/app/employer/delivery-map/page.tsx"],"sourcesContent":["import React from 'react'\nimport dynamic from 'next/dynamic'\n\nconst DeliveryMap = dynamic(() => import('../../../../components/ui/delivery-map'), { ssr: false })\n\nexport const metadata = {\n  title: 'Delivery partners live map',\n}\n\nexport default function Page() {\n  return (\n    <div>\n      <h1 className=\"text-xl font-semibold mb-4\">Live Delivery Partners (Pan India)</h1>\n      <div className=\"rounded-lg border bg-white p-4\">\n        <DeliveryMap enterpriseId={'emp_001'} />\n      </div>\n    </div>\n  )\n}\n"],"names":[],"mappings":";;;;;;;AACA;;;;AAEA,MAAM,cAAc,IAAA,0KAAO,EAAC;;;;;;IAA0D,KAAK;;AAEpF,MAAM,WAAW;IACtB,OAAO;AACT;AAEe,SAAS;IACtB,qBACE,8OAAC;;0BACC,8OAAC;gBAAG,WAAU;0BAA6B;;;;;;0BAC3C,8OAAC;gBAAI,WAAU;0BACb,cAAA,8OAAC;oBAAY,cAAc;;;;;;;;;;;;;;;;;AAInC"}}]
+}

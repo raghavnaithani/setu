@@ -1,0 +1,17 @@
+{
+  "[project]/components/ui/heat-layer.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/ui/heat-layer.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_4ff55449._.js",
+      "static/chunks/components_ui_heat-layer_tsx_2f062602._.js",
+      "static/chunks/components_ui_heat-layer_tsx_9bc2dbc7._.js"
+    ]
+  },
+  "[project]/node_modules/react-leaflet/lib/index.js [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/node_modules/react-leaflet/lib/index.js [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_ec26c0f0._.js",
+      "static/chunks/node_modules_react-leaflet_lib_index_40bdbb5f.js"
+    ]
+  }
+}

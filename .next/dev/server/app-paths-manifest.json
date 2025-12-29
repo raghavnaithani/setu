@@ -1,0 +1,11 @@
+{
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/employer/analytics/page": "app/employer/analytics/page.js",
+  "/employer/notifications/page": "app/employer/notifications/page.js",
+  "/employer/onboard/page": "app/employer/onboard/page.js",
+  "/employer/page": "app/employer/page.js",
+  "/employer/tasks/page": "app/employer/tasks/page.js",
+  "/enterprise/events/page": "app/enterprise/events/page.js",
+  "/page": "app/page.js"
+}

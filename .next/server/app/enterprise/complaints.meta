@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/enterprise/layout,_N_T_/enterprise/complaints/layout,_N_T_/enterprise/complaints/page,_N_T_/enterprise/complaints"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/enterprise/complaints/__PAGE__",
+    "/enterprise/complaints",
+    "/enterprise",
+    "/_index",
+    "/_head"
+  ]
+}

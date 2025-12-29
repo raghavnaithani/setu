@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/employer/layout,_N_T_/employer/onboard/layout,_N_T_/employer/onboard/page,_N_T_/employer/onboard"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/employer/onboard/__PAGE__",
+    "/employer/onboard",
+    "/employer",
+    "/_index",
+    "/_head"
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/employer/workers/[id]",
+      "regex": "^/employer/workers/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/employer/workers/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/enterprise/complaints/[id]",
+      "regex": "^/enterprise/complaints/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/enterprise/complaints/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/auth/login",
+      "regex": "^/api/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/login(?:/)?$"
+    },
+    {
+      "page": "/api/auth/signup",
+      "regex": "^/api/auth/signup(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/signup(?:/)?$"
+    },
+    {
+      "page": "/api/employer/bulk",
+      "regex": "^/api/employer/bulk(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/employer/bulk(?:/)?$"
+    },
+    {
+      "page": "/api/employer/delivery/list",
+      "regex": "^/api/employer/delivery/list(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/employer/delivery/list(?:/)?$"
+    },
+    {
+      "page": "/api/employer/delivery/stream",
+      "regex": "^/api/employer/delivery/stream(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/employer/delivery/stream(?:/)?$"
+    },
+    {
+      "page": "/auth/login",
+      "regex": "^/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/login(?:/)?$"
+    },
+    {
+      "page": "/auth/signup",
+      "regex": "^/auth/signup(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/signup(?:/)?$"
+    },
+    {
+      "page": "/employer",
+      "regex": "^/employer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer(?:/)?$"
+    },
+    {
+      "page": "/employer/analytics",
+      "regex": "^/employer/analytics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/analytics(?:/)?$"
+    },
+    {
+      "page": "/employer/bulk",
+      "regex": "^/employer/bulk(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/bulk(?:/)?$"
+    },
+    {
+      "page": "/employer/contracts",
+      "regex": "^/employer/contracts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/contracts(?:/)?$"
+    },
+    {
+      "page": "/employer/delivery-map",
+      "regex": "^/employer/delivery\\-map(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/delivery\\-map(?:/)?$"
+    },
+    {
+      "page": "/employer/notifications",
+      "regex": "^/employer/notifications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/notifications(?:/)?$"
+    },
+    {
+      "page": "/employer/onboard",
+      "regex": "^/employer/onboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/onboard(?:/)?$"
+    },
+    {
+      "page": "/employer/settings",
+      "regex": "^/employer/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/settings(?:/)?$"
+    },
+    {
+      "page": "/employer/tasks",
+      "regex": "^/employer/tasks(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/tasks(?:/)?$"
+    },
+    {
+      "page": "/employer/verify",
+      "regex": "^/employer/verify(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/verify(?:/)?$"
+    },
+    {
+      "page": "/employer/workers",
+      "regex": "^/employer/workers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employer/workers(?:/)?$"
+    },
+    {
+      "page": "/enterprise/complaints",
+      "regex": "^/enterprise/complaints(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/enterprise/complaints(?:/)?$"
+    },
+    {
+      "page": "/enterprise/dashboard",
+      "regex": "^/enterprise/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/enterprise/dashboard(?:/)?$"
+    },
+    {
+      "page": "/enterprise/events",
+      "regex": "^/enterprise/events(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/enterprise/events(?:/)?$"
+    },
+    {
+      "page": "/verify",
+      "regex": "^/verify(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/verify(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

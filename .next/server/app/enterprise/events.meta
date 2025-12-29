@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/enterprise/layout,_N_T_/enterprise/events/layout,_N_T_/enterprise/events/page,_N_T_/enterprise/events"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/enterprise/events/__PAGE__",
+    "/enterprise/events",
+    "/enterprise",
+    "/_index",
+    "/_head"
+  ]
+}
