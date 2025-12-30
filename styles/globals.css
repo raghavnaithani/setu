@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;600&display=swap');
 @import 'tailwindcss';
 @import 'tw-animate-css';
 
@@ -120,6 +121,62 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    /* softened background gradient for better content contrast */
+    background-image: linear-gradient(180deg, rgba(10,11,13,0.12), rgba(3,7,18,0.5));
+    background-attachment: fixed;
   }
+}
+
+/* Brand utilities and improved card/button styles */
+@layer components {
+  .app-card {
+    background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+    border: 1px solid rgba(255,255,255,0.06);
+    box-shadow: 0 6px 18px rgba(2,6,23,0.12), inset 0 1px 0 rgba(255,255,255,0.03);
+    border-radius: var(--radius);
+    padding: 1rem;
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    backdrop-filter: blur(6px) saturate(120%);
+  }
+  .app-card:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(2,6,23,0.15); }
+
+  .glass {
+    background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+    border: 1px solid rgba(255,255,255,0.04);
+    backdrop-filter: blur(8px);
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-semibold shadow-sm transition-colors;
+  }
+  .btn-primary {
+    background-image: linear-gradient(90deg, rgba(16,185,129,1), rgba(14,165,233,1));
+    color: white;
+    box-shadow: 0 6px 18px rgba(16,185,129,0.08);
+  }
+  .btn-outline {
+    @apply border border-slate-600 text-slate-200 bg-transparent;
+  }
+
+  .muted { color: var(--color-muted-foreground); }
+
+  .card-title { @apply text-lg font-semibold tracking-tight; }
+  .card-desc { @apply text-sm text-slate-300; }
+
+  .app-input {
+    @apply w-full rounded-md px-3 py-2 text-sm bg-slate-900 text-slate-100 border border-slate-700;
+    transition: box-shadow .12s ease, border-color .12s ease;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.02);
+  }
+  .app-input:focus { outline: none; border-color: rgba(59,130,246,0.8); box-shadow: 0 6px 18px rgba(59,130,246,0.06); }
+
+  .app-table table { width: 100%; border-collapse: separate; border-spacing: 0 10px; }
+  .app-table thead th { @apply text-sm text-slate-400 font-medium px-4 py-3; text-transform: uppercase; letter-spacing: .02em; }
+  .app-table tbody tr { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border: 1px solid rgba(255,255,255,0.04); box-shadow: 0 8px 24px rgba(2,6,23,0.06); border-radius: 8px; }
+  .app-table td { @apply px-4 py-4 text-sm text-slate-200; }
+
+  /* Sidebar tweak */
+  .app-sidebar { background: linear-gradient(180deg, rgba(2,6,23,0.85), rgba(8,10,20,0.78)); border-right: 1px solid rgba(255,255,255,0.03); }
 }

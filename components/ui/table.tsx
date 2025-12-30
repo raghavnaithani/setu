@@ -1,8 +1,9 @@
 import React from "react"
 
 export function Table({ children, className = "", ...rest }: any) {
+  const wrapper = className && className.includes('app-card') ? className : `app-card app-table ${className}`.trim()
   return (
-    <div className={`overflow-auto ${className}`} {...rest}>
+    <div className={`${wrapper} overflow-auto`} {...rest}>
       <table className="min-w-full">{children}</table>
     </div>
   )

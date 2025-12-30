@@ -9,14 +9,31 @@ __turbopack_context__.s([
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 "use client";
 ;
-function Button({ children, className = "", ...rest }) {
+function Button({ children, className = "", variant = "primary", ...rest }) {
+    if (className && className.includes("btn")) {
+        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+            ...rest,
+            className: className,
+            children: children
+        }, void 0, false, {
+            fileName: "[project]/components/ui/button.tsx",
+            lineNumber: 8,
+            columnNumber: 7
+        }, this);
+    }
+    const variantMap = {
+        primary: "btn btn-primary",
+        outline: "btn btn-outline",
+        ghost: "btn bg-transparent text-slate-200"
+    };
+    const classes = `${variantMap[variant] ?? variantMap.primary} ${className}`.trim();
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
         ...rest,
-        className: `inline-flex items-center justify-center ${className}`,
+        className: classes,
         children: children
     }, void 0, false, {
         fileName: "[project]/components/ui/button.tsx",
-        lineNumber: 7,
+        lineNumber: 23,
         columnNumber: 5
     }, this);
 }
@@ -36,13 +53,15 @@ __turbopack_context__.s([
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 ;
-function Input(props) {
+function Input({ className = "", ...props }) {
+    const classes = `${className}`.trim();
+    const combined = classes.includes('app-input') ? classes : `app-input ${classes}`.trim();
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-        className: "w-full p-2 rounded bg-slate-900",
+        className: combined,
         ...props
     }, void 0, false, {
         fileName: "[project]/components/ui/input.tsx",
-        lineNumber: 4,
+        lineNumber: 6,
         columnNumber: 10
     }, this);
 }
@@ -72,7 +91,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 function Card({ children, className = "", ...rest }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: `rounded-md border border-slate-700 bg-slate-800 p-4 ${className}`,
+        className: `app-card ${className}`,
         ...rest,
         children: children
     }, void 0, false, {
@@ -96,7 +115,7 @@ function CardHeader({ children, className = "", ...rest }) {
 _c1 = CardHeader;
 function CardTitle({ children, className = "", ...rest }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-        className: `text-lg font-semibold ${className}`,
+        className: `card-title ${className}`,
         ...rest,
         children: children
     }, void 0, false, {
@@ -108,7 +127,7 @@ function CardTitle({ children, className = "", ...rest }) {
 _c2 = CardTitle;
 function CardDescription({ children, className = "", ...rest }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-        className: `text-sm text-slate-300 ${className}`,
+        className: `card-desc ${className}`,
         ...rest,
         children: children
     }, void 0, false, {
@@ -153,12 +172,8 @@ __turbopack_context__.s([
     "downloadJson",
     ()=>downloadJson
 ]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/clsx/dist/clsx.mjs [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$tailwind$2d$merge$2f$dist$2f$bundle$2d$mjs$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/tailwind-merge/dist/bundle-mjs.mjs [app-client] (ecmascript)");
-;
-;
-function cn(...inputs) {
-    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$tailwind$2d$merge$2f$dist$2f$bundle$2d$mjs$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["twMerge"])((0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["clsx"])(inputs));
+function cn(...parts) {
+    return parts.filter(Boolean).join(" ");
 }
 function downloadJson(data, filename = "export.json") {
     const json = JSON.stringify(data, null, 2);

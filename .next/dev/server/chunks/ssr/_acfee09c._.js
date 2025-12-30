@@ -42,20 +42,21 @@ __turbopack_context__.s([
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
 ;
 function Table({ children, className = "", ...rest }) {
+    const wrapper = className && className.includes('app-card') ? className : `app-card app-table ${className}`.trim();
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: `overflow-auto ${className}`,
+        className: `${wrapper} overflow-auto`,
         ...rest,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("table", {
             className: "min-w-full",
             children: children
         }, void 0, false, {
             fileName: "[project]/components/ui/table.tsx",
-            lineNumber: 6,
+            lineNumber: 7,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/components/ui/table.tsx",
-        lineNumber: 5,
+        lineNumber: 6,
         columnNumber: 5
     }, this);
 }
@@ -66,7 +67,7 @@ function TableHeader({ children, className = "", ...rest }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/components/ui/table.tsx",
-        lineNumber: 12,
+        lineNumber: 13,
         columnNumber: 10
     }, this);
 }
@@ -77,7 +78,7 @@ function TableBody({ children, className = "", ...rest }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/components/ui/table.tsx",
-        lineNumber: 16,
+        lineNumber: 17,
         columnNumber: 10
     }, this);
 }
@@ -88,7 +89,7 @@ function TableRow({ children, className = "", ...rest }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/components/ui/table.tsx",
-        lineNumber: 20,
+        lineNumber: 21,
         columnNumber: 10
     }, this);
 }
@@ -99,7 +100,7 @@ function TableHead({ children, className = "", ...rest }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/components/ui/table.tsx",
-        lineNumber: 24,
+        lineNumber: 25,
         columnNumber: 10
     }, this);
 }
@@ -110,7 +111,7 @@ function TableCell({ children, className = "", ...rest }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/components/ui/table.tsx",
-        lineNumber: 28,
+        lineNumber: 29,
         columnNumber: 10
     }, this);
 }

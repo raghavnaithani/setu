@@ -1,5 +1,7 @@
 import React from "react"
 
-export function Input(props: any) {
-  return <input className="w-full p-2 rounded bg-slate-900" {...props} />
+export function Input({ className = "", ...props }: any) {
+  const classes = `${className}`.trim()
+  const combined = classes.includes('app-input') ? classes : `app-input ${classes}`.trim()
+  return <input className={combined} {...props} />
 }

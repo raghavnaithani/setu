@@ -1,11 +1,20 @@
 {
   "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/employer/delivery/list/route": "app/api/employer/delivery/list/route.js",
+  "/api/employer/delivery/stream/route": "app/api/employer/delivery/stream/route.js",
   "/auth/login/page": "app/auth/login/page.js",
+  "/auth/signup/page": "app/auth/signup/page.js",
   "/employer/analytics/page": "app/employer/analytics/page.js",
+  "/employer/bulk/page": "app/employer/bulk/page.js",
+  "/employer/contracts/page": "app/employer/contracts/page.js",
+  "/employer/delivery-map/page": "app/employer/delivery-map/page.js",
   "/employer/notifications/page": "app/employer/notifications/page.js",
   "/employer/onboard/page": "app/employer/onboard/page.js",
   "/employer/page": "app/employer/page.js",
+  "/employer/settings/page": "app/employer/settings/page.js",
   "/employer/tasks/page": "app/employer/tasks/page.js",
+  "/employer/workers/page": "app/employer/workers/page.js",
   "/enterprise/events/page": "app/enterprise/events/page.js",
-  "/page": "app/page.js"
+  "/page": "app/page.js",
+  "/verify/page": "app/verify/page.js"
 }

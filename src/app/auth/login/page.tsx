@@ -20,21 +20,30 @@ export default function LoginPage() {
 
   return (
     <main className="container py-16">
-      <div className="max-w-md mx-auto bg-slate-800 rounded-md p-6">
+      <div className="max-w-md mx-auto app-card">
         <h2 className="text-2xl font-bold mb-2">Login</h2>
-        <p className="text-slate-300 text-sm mb-4">Use an existing account or sign up.</p>
+        <p className="muted text-sm mb-4">Use an existing account or sign up.</p>
         <form onSubmit={onSubmit} className="space-y-4">
           <div>
             <label className="block text-sm">Email</label>
-            <input value={email} onChange={(e) => setEmail(e.target.value)} className="w-full mt-1 p-2 rounded bg-slate-900" />
+            <input
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              className="app-input mt-1"
+            />
           </div>
           <div>
             <label className="block text-sm">Password</label>
-            <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} className="w-full mt-1 p-2 rounded bg-slate-900" />
+            <input
+              type="password"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              className="app-input mt-1"
+            />
           </div>
           {error && <div className="text-sm text-red-400">{error}</div>}
           <div className="flex justify-between items-center">
-            <button className="bg-blue-600 hover:bg-blue-700 py-2 px-4 rounded">Log in</button>
+            <button className="btn btn-primary">Log in</button>
           </div>
         </form>
       </div>
