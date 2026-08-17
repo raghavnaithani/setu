@@ -10,7 +10,7 @@ services:
       - mongo_data:/data/db
 
   zookeeper:
-    image: bitnami/zookeeper:3
+    image: soldevelo/zookeeper:3.9
     container_name: securegig_zookeeper
     environment:
       - ALLOW_ANONYMOUS_LOGIN=yes
@@ -18,7 +18,7 @@ services:
       - "2181:2181"
 
   kafka:
-    image: bitnami/kafka:3
+    image: soldevelo/kafka:3.9
     container_name: securegig_kafka
     environment:
       - KAFKA_BROKER_ID=1
